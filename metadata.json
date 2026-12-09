@@ -1,0 +1,8 @@
+{
+  "name": "Remix FORENSIC VISION AI",
+  "description": "AI-Powered Forensic Facial Composite Sketch Generation and Suspect Similarity Search System.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
